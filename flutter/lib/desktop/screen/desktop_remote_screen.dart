@@ -6,6 +6,7 @@ import 'package:flutter_hbb/models/state_model.dart';
 import 'package:provider/provider.dart';
 
 /// multi-tab desktop remote screen
+/// 多标签桌面远程屏幕
 class DesktopRemoteScreen extends StatelessWidget {
   final Map<String, dynamic> params;
 
@@ -26,6 +27,7 @@ class DesktopRemoteScreen extends StatelessWidget {
         child: Scaffold(
           // Set transparent background for padding the resize area out of the flutter view.
           // This allows the wallpaper goes through our resize area. (Linux only now).
+          // 这使得壁纸能够通过我们的尺寸调整区域。（目前仅限Linux系统）。
           backgroundColor: isLinux ? Colors.transparent : null,
           body: ConnectionTabPage(
             params: params,

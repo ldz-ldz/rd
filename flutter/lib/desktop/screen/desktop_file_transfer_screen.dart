@@ -4,6 +4,7 @@ import 'package:flutter_hbb/desktop/pages/file_manager_tab_page.dart';
 import 'package:provider/provider.dart';
 
 /// multi-tab file transfer remote screen
+/// 多标签文件传输远程屏幕
 class DesktopFileTransferScreen extends StatelessWidget {
   final Map<String, dynamic> params;
 
